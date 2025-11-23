@@ -1,0 +1,53 @@
+{
+    // ===== BASIC =====
+    "editor.wordWrap": "on",
+    "editor.tabSize": 4,
+    "editor.formatOnSave": true,
+
+    // ===== PHP VALIDATION =====
+    "php.validate.enable": true,
+    "php.validate.executablePath": "C:/xampp/php/php.exe",
+
+    // ===== PHP — MATIKAN SEMUA INLAY HINTS =====
+    "php.inlayHints.parameterNames.enabled": "none",
+    "php.inlayHints.parameterTypes.enabled": false,
+    "php.inlayHints.variableTypes.enabled": false,
+    "php.inlayHints.propertyDeclarationTypes.enabled": false,
+    "php.inlayHints.functionLikeReturnTypes.enabled": false,
+    "php.inlayHints.includeUnverified": false,
+
+    // ===== INTELEPHENSE — MATIKAN SEMUA HINT / SUGGESTION KARNA MUNCUL ANEH =====
+    "intelephense.completion.triggerParameterHints": false,
+    "intelephense.completion.enable": true,
+    "intelephense.format.enable": true,
+    "intelephense.diagnostics.enable": true,
+    "intelephense.signatureHelp.enable": false,
+    "intelephense.hover.enable": true,
+    "intelephense.references.exclude": ["**/vendor/**"],
+
+    // MATIKAN TYPE HINTS
+    "intelephense.inlayHints.parameterNames.enabled": "none",
+    "intelephense.inlayHints.parameterTypes.enabled": false,
+    "intelephense.inlayHints.variableTypes.enabled": false,
+    "intelephense.inlayHints.propertyDeclarationTypes.enabled": false,
+    "intelephense.inlayHints.functionLikeReturnTypes.enabled": false,
+
+    // ===== MATIKAN PARAMETER HINTS UNTUK SEMUA BAHASA =====
+    "editor.inlayHints.enabled": "off",
+
+    // ===== MATIKAN SNIPPET YANG SUKA BIKIN REKOMENDASI ANEH =====
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.parameterHints.enabled": false,
+    "editor.quickSuggestions": {
+        "other": true,
+        "comments": false,
+        "strings": false
+    },
+
+    // ===== FORMATTER =====
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client",
+    "[php]": {
+        "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+    }
+}
+
